@@ -2,7 +2,7 @@
 
 ## 👨‍💻 About Me
 
-I'm an Electronics Engineering student at Instituto Tecnológico de Costa Rica (TEC), passionate about hardware development, digital systems and emerging technologies.
+I'm an Electronic Engineering student at the Costa Rica Institute of Technology (TEC), interested in digital design, FPGA development, semiconductor reliability, machine learning and system modeling.
 
 ## 🛠️ Languages & Technologies
 
